@@ -66,7 +66,7 @@ A public engineering reference for the critical boundary between **AI reasoning 
 
 **Evidence:** 4/4 focused synthetic reference tests passed. This is an architectural demonstration, not a claim of enterprise production deployment.
 
-[Inspect public repository](https://github.com/RizAISystems/bounded-agentic-execution-architecture) · [Technical overview](https://riz-ai.rz07860.chatgpt.site/technology-opportunities/governed-agentic-execution/)
+[Inspect the reference I authored, now maintained at ILLAA](https://github.com/illaa-engineering/bounded-agentic-execution-architecture) · [Technical overview](https://riz-ai.rz07860.chatgpt.site/technology-opportunities/governed-agentic-execution/)
 
 ## Engineering foundations beyond AI
 
